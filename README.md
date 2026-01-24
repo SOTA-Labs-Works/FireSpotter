@@ -1,4 +1,4 @@
-# 🔥 FireSpotter Hybrid: Гибридная система детекции огня и дыма
+<img width="1278" height="457" alt="image" src="https://github.com/user-attachments/assets/5bac8f16-9964-423d-ae66-ebc3780fb9a6" /># 🔥 FireSpotter Hybrid: Гибридная система детекции огня и дыма
 
 [![Python 3.10.11](https://img.shields.io/badge/python-3.10.11-blue.svg)](https://www.python.org/downloads/release/python-31011/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0-orange.svg)](https://pytorch.org/)
@@ -101,7 +101,7 @@ run.bat
 ```
 
 #### Параметры запуска:
-- `--source`: источник видео (0 для веб-камеры, путь к файлу)
+- `--video`: источник видео (0 для веб-камеры, путь к файлу)
 - `--conf-threshold`: порог уверенности для детекции (по умолчанию: 0.5)
 - `--show-fps`: отображение FPS (кадров в секунду)
 - `--save-output`: сохранение результата в видеофайл
