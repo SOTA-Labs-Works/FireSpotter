@@ -35,6 +35,19 @@
                                   YOLOv5 → Детекция → Результат + Тревога
 ```
 
+## 🎬 Демонстрация работы
+
+<div align="center">
+
+### 📹 Видео-демонстрация
+[![Видео-демонстрация FireSpotter](https://img.shields.io/badge/▶_Воспроизвести_видео-FF0000?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=1a1a1a)](https://drive.google.com/file/d/1tdJS1v9JeYlAQ4Rx_n0rNTatNMFhE6ZP/view)
+
+<img src="https://via.placeholder.com/800x20/FF6B6B/FFFFFF?text=_______________________________" style="width: 800px; max-width: 100%; height: 3px; margin: 10px 0;">
+
+
+</div>
+
+
 ## 📊 Метрики производительности
 
 ### Общая точность YOLOv5
