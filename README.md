@@ -87,12 +87,12 @@ pip install -r requirements.txt
 
 #### Вариант 1: Использование веб-камеры
 ```bash
-python hybrid_inference.py --source 0
+python hybrid_inference.py --video 0
 ```
 
 #### Вариант 2: Использование видеофайла
 ```bash
-python hybrid_inference.py --source path/to/your/video.mp4
+python hybrid_inference.py --video path/to/your/video.mp4
 ```
 
 #### Вариант 3: Использование готового скрипта (Windows)
