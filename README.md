@@ -1,4 +1,6 @@
-<img width="1278" height="457" alt="image" src="https://github.com/user-attachments/assets/5bac8f16-9964-423d-ae66-ebc3780fb9a6" /># 🔥 FireSpotter Hybrid: Гибридная система детекции огня и дыма
+# 🔥 FireSpotter Hybrid: Гибридная система детекции огня и дыма
+
+> Проект [S.O.T.A. Labs](https://github.com/SOTA-Labs-Works)
 
 [![Python 3.10.11](https://img.shields.io/badge/python-3.10.11-blue.svg)](https://www.python.org/downloads/release/python-31011/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0-orange.svg)](https://pytorch.org/)
@@ -99,6 +101,8 @@ python hybrid_inference.py --video path/to/your/video.mp4
 ```bash
 run.bat
 ```
+
+<img width="1278" height="457" alt="image" src="https://github.com/user-attachments/assets/5bac8f16-9964-423d-ae66-ebc3780fb9a6" />
 
 #### Параметры запуска:
 - `--video`: источник видео (0 для веб-камеры, путь к файлу)
